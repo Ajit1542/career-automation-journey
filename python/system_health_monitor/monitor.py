@@ -6,9 +6,9 @@ def cpu_usage(interval=1):
 
 def memory_usage():
     m_usage = psutil.virtual_memory()
-    m_usage = 90
-    return m_usage
-    # return m_usage.percent
+    # m_usage = 90
+    # return m_usage
+    return m_usage.percent
 
 def disk_usage():
     
